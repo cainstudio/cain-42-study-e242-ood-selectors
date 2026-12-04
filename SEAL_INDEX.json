@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e242-ood-selectors-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e242-ood-selectors-2026-11-25/",
+   "decision_id": "fd_9c7fda4bfe6d42398eb78f95",
+   "ip_flagged": 0,
+   "merkle_root": "41d9274c689f6c09acd3bdedece3fcf99d032508333d960ca54745465f2237e5",
+   "seal_label": "OMEGA-000000182",
+   "seal_number": 182,
+   "sealed_at": "2026-11-25T02:00:06Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e242_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e242.verify.v1\", \"checks\": 70, \"passed\": 70, \"failed\": [], \"witnesses_reapplied\": 651, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.003569}"
+  }
+ }
+}
